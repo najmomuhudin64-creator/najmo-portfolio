@@ -1,0 +1,3 @@
+﻿Geli faylasha iyo folder-ka images ee ku jira github-ready gudaha root-ka GitHub repository-gaaga.
+Hubi in index.html, style.css, script.js, iyo images/ ay isku heer yihiin.
+GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root).
